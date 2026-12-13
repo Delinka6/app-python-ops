@@ -6,7 +6,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Delinka6/app-python', branch: 'main'
+                git url: 'https://github.com/Delinka6/app-python.git', branch: 'main'
             }
         }
 
